@@ -18,7 +18,7 @@ const STORES = {
   chrome: 'https://chromewebstore.google.com/detail/hide-the-slop/ijoplnhgjdnkohkifananhbeonndcnll',
   firefox: 'https://addons.mozilla.org/firefox/addon/hide-the-slop/',
   edge: 'https://chromewebstore.google.com/detail/hide-the-slop/ijoplnhgjdnkohkifananhbeonndcnll',
-  safari: 'https://apps.apple.com/app/id6834020766',
+  safari: 'https://apps.apple.com/app/hide-the-slop/id6834020766',
 };
 const PAGES = ['home', 'privacy'];
 // Every name a total can have, so a made-up path can never create a row.

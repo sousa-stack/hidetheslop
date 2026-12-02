@@ -2,7 +2,7 @@
 
 What's in App Store Connect for Hide the Slop on the Mac. Written 2026-11-12 for version 1.11.0. Field limits are App Store Connect's. Copy says "you" and "your", like the extension.
 
-**Status:** 1.11.0, build 202611121133, was submitted for review on 2026-11-12 with manual release, so an approved version waits for Kevin. The listing below is what was entered.
+**Status:** 1.11.0, build 202611121133, was submitted for review on 2026-11-12 with manual release, and Apple approved it on 2026-12-02 (submission 33421f12-2e8f-4f2d-a946-bc187d9e4869). Kevin released it the same day, and it's live at [apps.apple.com/app/hide-the-slop/id6834020766](https://apps.apple.com/app/hide-the-slop/id6834020766), which is where the site's Safari button goes. The listing below is what was entered.
 
 ## App Information
 
